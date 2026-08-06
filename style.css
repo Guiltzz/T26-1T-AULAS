@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgba(0, 35, 150, 0.856);
+    margin-top: auto;
+    padding: 40px;
+}
+h1 {
+    color: rgba(231, 216, 0, 0.808);
+     max-width: 1100px; /*largura maxima*/
+    margin: 30px auto;
+}
+
+p {
+    color: rgb(180, 180, 180);
+    font-size: 30px;
+    max-width: 1100px; /*largura maxima*/
+    margin: 30px auto;
+}
